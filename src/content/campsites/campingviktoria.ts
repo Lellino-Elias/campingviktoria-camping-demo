@@ -11,7 +11,6 @@ const campingviktoria: CampsiteConfig = {
   brandKind: "Camping seit 1968",
   regionLong: "Wald im Pinzgau · Nationalpark Hohe Tauern · Salzburg",
 
-  theme: "alpin",
   heroVariant: "center",
 
   claim: "Alpencamping seit 1968 — mitten im Nationalpark Hohe Tauern",
