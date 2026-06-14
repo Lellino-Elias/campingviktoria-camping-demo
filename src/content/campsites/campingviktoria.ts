@@ -93,12 +93,12 @@ const campingviktoria: CampsiteConfig = {
       {
         title: "Aufenthaltsraum & Terrasse",
         text: "Gemütlicher Aufenthaltsraum mit Kabel-TV und Kühlschrank, dazu Waschmaschine und Trockner direkt am Platz.",
-        image: { src: `${IMG}/gallery-1b47edfdf3.webp`, alt: "Terrasse und Aufenthaltsbereich am Camping Viktoria mit Bergblick" },
+        image: { src: `${IMG}/gallery-99779f8004.webp`, alt: "Außenbereich und Aufenthaltszone am Camping Viktoria mit Bäumen und grüner Wiese" },
       },
       {
         title: "Empfang & Service",
         text: "Persönliche Anmeldung, gratis WLAN und auf Wunsch Brötchen- sowie Essens-Lieferservice direkt an deinen Platz.",
-        image: { src: `${IMG}/gallery-99779f8004.webp`, alt: "Anmeldung und Empfangshütte am Camping Viktoria" },
+        image: { src: `${IMG}/gallery-1b47edfdf3.webp`, alt: "Das blaue Empfangsgebäude mit Terrasse und Bergblick am Camping Viktoria" },
       },
     ],
   },
