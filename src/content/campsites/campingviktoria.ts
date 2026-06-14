@@ -71,6 +71,11 @@ const campingviktoria: CampsiteConfig = {
       "Saubere Sanitäranlagen, Strom, gratis WLAN und ein gemütlicher Aufenthaltsraum — alles, was du für entspannte Campingtage zwischen den Bergen brauchst.",
     features: [
       {
+        title: "Van, Wohnmobil & Dachzelt",
+        text: "Eigene Tagespreise für VW-Bus, Campervan und Auto mit Dachzelt — unkompliziert anreisen und einfach stehen bleiben.",
+        image: { src: `${IMG}/gallery-2ab12acfbb.webp`, alt: "VW-Campervan mit Aufstelldach auf dem Wiesenstellplatz vor verschneiten Bergen am Camping Viktoria" },
+      },
+      {
         title: "Stellplätze auf der Wiese",
         text: "Ebene, gepflegte Wiesenplätze mit Stromanschluss (€ 6 pro Tag, pauschal) — und Bergblick in fast jede Richtung.",
         image: { src: `${IMG}/gallery-174a64a744.webp`, alt: "Wiesenstellplätze mit Wohnmobilen und Zelten unter Bäumen am Camping Viktoria" },
@@ -79,11 +84,6 @@ const campingviktoria: CampsiteConfig = {
         title: "Zelten unter Bäumen",
         text: "Schattige Zeltwiese mit eigenen Tarifen für kleine, große und extra große Zelte — ideal für Wanderer und Radler.",
         image: { src: `${IMG}/gallery-fb80154695.webp`, alt: "Zelte und Vorzelte unter Bäumen auf der Zeltwiese am Camping Viktoria" },
-      },
-      {
-        title: "Van, Wohnmobil & Dachzelt",
-        text: "Eigene Tagespreise für VW-Bus, Campervan und Auto mit Dachzelt — unkompliziert anreisen und einfach stehen bleiben.",
-        image: { src: `${IMG}/gallery-2ab12acfbb.webp`, alt: "VW-Campervan mit Aufstelldach auf dem Stellplatz vor verschneiten Bergen" },
       },
       {
         title: "Motorradfreundlich",
