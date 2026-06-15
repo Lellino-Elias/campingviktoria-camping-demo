@@ -62,7 +62,7 @@ const campingviktoria: CampsiteConfig = {
   saison: { von: "April", bis: "Oktober" },
 
   hero: {
-    aerial: { src: `${IMG}/gallery-12ca393be5.webp`, alt: "Camping Viktoria in Wald im Pinzgau mit schneebedeckter Bergkulisse der Hohen Tauern" },
+    aerial: { src: `${IMG}/gallery-fce745f6b8.webp`, alt: "Einfahrt zum Camping Viktoria in Wald im Pinzgau mit Fahnen, blauem Haus und grüner Bergkulisse" },
   },
 
   camping: {
@@ -88,7 +88,7 @@ const campingviktoria: CampsiteConfig = {
       {
         title: "Motorradfreundlich",
         text: "Direkt am Gerlospass gelegen: ein beliebter Ausgangspunkt für Biker, die kurvenreiche Bergstrecken lieben.",
-        image: { src: `${IMG}/gallery-a23f1741da.webp`, alt: "Motorrad und Wohnmobil am Eingang des Camping Viktoria" },
+        image: { src: `${IMG}/gallery-4aabe658d5.webp`, alt: "Wohnwagen und Motorräder im Morgenlicht auf den Stellplätzen des Camping Viktoria" },
       },
       {
         title: "Aufenthaltsraum & Terrasse",
@@ -167,10 +167,10 @@ const campingviktoria: CampsiteConfig = {
     tag: "April bis Oktober",
     moreCount: 12,
     images: [
-      { src: `${IMG}/gallery-fce745f6b8.webp`, alt: "Camping Viktoria mit grünen Hängen, Flaggen und gepflegter Außenanlage" },
+      { src: `${IMG}/gallery-12ca393be5.webp`, alt: "Das blaue Camping-Viktoria-Gebäude mit Schild und schneebedeckten Hohen-Tauern-Gipfeln" },
       { src: `${IMG}/gallery-22e5857442.webp`, alt: "Fassade des Camping Viktoria mit Schriftzug und Pinzgauer Wappen" },
-      { src: `${IMG}/gallery-3be076a2b3.webp`, alt: "Einfahrt und Platzweg am Camping Viktoria mit Blick ins Tal" },
-      { src: `${IMG}/gallery-4aabe658d5.webp`, alt: "Morgenstimmung über Wohnwagen und Zelten am Camping Viktoria" },
+      { src: `${IMG}/gallery-3be076a2b3.webp`, alt: "Einfahrt und Platzweg am Camping Viktoria mit Wohnmobil und Blick ins Tal" },
+      { src: `${IMG}/gallery-5537d69c49.webp`, alt: "Das Kristallbad Wald — großes Hallenbad mit Glasfront, Smaragdschmuck und Bergblick" },
     ],
   },
 
